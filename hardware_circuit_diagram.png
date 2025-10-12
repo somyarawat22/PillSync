@@ -1,0 +1,70 @@
+Diagram Details:
+
+Arduino Uno
+
+RTC DS3231 module
+
+SDA → A4
+
+SCL → A5
+
+VCC → 5V
+
+GND → GND
+
+
+HC-05 Bluetooth module
+
+TX → RX (Pin 0)
+
+RX → TX (Pin 1)
+
+VCC → 5V
+
+GND → GND
+
+
+IR Sensor
+
+OUT → D7
+
+VCC → 5V
+
+GND → GND
+
+
+Buzzer
+
+→ D8
+
+
+→ GND
+
+
+
+LED
+
+→ D9 (with 220Ω resistor)
+
+
+→ GND
+
+
+
+16x2 LCD Display
+
+RS → D12
+
+EN → D11
+
+D4 → D5
+
+D5 → D4
+
+D6 → D3
+
+D7 → D2
+
+VCC → 5V
+
+GND → GND
