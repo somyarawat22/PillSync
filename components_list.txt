@@ -1,0 +1,15 @@
+PillSync Smart Medicine Box - Component List
+
+1. Arduino Uno (1x)
+2. RTC DS3231 Module (1x)
+3. IR Sensor (1x)
+4. Buzzer (1x)
+5. 16x2 LCD Display (1x)
+6. HC-05 Bluetooth Module (1x)
+7. LED (1x)
+8. 220Ω Resistor (1x)
+9. Jumper Wires (Male-to-Male / Male-to-Female)
+10. Breadboard (1x)
+11. USB Cable (for uploading code)
+12. 5V Power Supply or Adapter
+13. Pill Box (Physical compartments)
